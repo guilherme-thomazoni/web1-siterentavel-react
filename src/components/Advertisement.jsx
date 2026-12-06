@@ -6,7 +6,7 @@ function Advertisement() {
 
             <div>
                 <img
-                    src="public/memepedro.png"
+                    src={`${import.meta.env.BASE_URL}memepedro.png`}
                     alt="Anúncio publicitário"
                 />
             </div>
