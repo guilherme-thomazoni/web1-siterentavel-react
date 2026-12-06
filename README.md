@@ -2,6 +2,8 @@
 
 Calculadora de notas desenvolvida com React para ajudar estudantes a descobrir quanto precisam tirar na prova final para alcançar a média desejada.
 
+Link para o site publicado: https://guilherme-thomazoni.github.io/web1-siterentavel-react/
+
 ## Funcionalidades
 
 - Cálculo da nota necessária na prova final.
